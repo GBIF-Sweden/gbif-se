@@ -1750,5 +1750,29 @@
     "url": "https://www.gbif.org/event/a7bb7d-de01-49bd-b3c4-24f4c49",
     "start_time": "2026-12-10 01:00",
     "end_time": "2026-12-10 01:00"
+  },
+  {
+    "uid": "40d4d5-30f3-4f2d-86b9-821c526",
+    "title": "Mapping the gaps: National Stakeholder Workshop on Invasive Alien Species",
+    "description": "This national stakeholder consultation meeting involves representatives from government, private sector, local communities, academia, CSOs and other groups to identify and prioritize IAS data and data gaps to enhance smooth integration into national policies and plans. This event is related to the BID project: BID-AF2025-INS-336 <>",
+    "url": "https://www.gbif.org/event/40d4d5-30f3-4f2d-86b9-821c526",
+    "start_time": "2026-11-24 01:00",
+    "end_time": "2026-11-24 01:00"
+  },
+  {
+    "uid": "2bbace-fc3e-4c57-a2f0-eb77e43",
+    "title": "National training workshop: Invasive Alien Species data management",
+    "description": "This national training workshop is for participants from key biodiversity institutions invovled in the BID projectBID-AF2025-INS-336 <>. Specifically, it is relevant for data managers, curators, GIS experts, researchers and policy makers in these institutions. The training cover topics including data management, mobilization, publishing and use in accordance to GBIF standards.",
+    "url": "https://www.gbif.org/event/2bbace-fc3e-4c57-a2f0-eb77e43",
+    "start_time": "2026-11-25 01:00",
+    "end_time": "2026-11-25 01:00"
+  },
+  {
+    "uid": "5o7afcgI0G5RfSacP3kmIF",
+    "title": "CESP 2027 call for proposals: Q&A session",
+    "description": "The GBIF Secretariat is hosting an open Q&A session (in English) for nodes and project partners interested in submitting proposals to the 2027 CESP programme. This forum is an opportunity to clarify any questions about the call’s criteria, format, applying for CESP grant and the programme more generally. If you are looking for partners, it is also an opportunity to seek support. Note: CESP proposals must be submitted by either the head of delegation or the node manager representing a current GBIF Participant (either voting or associate). This webinar is intended for heads of delegation, node managers, node staff and/or potential project partners. Register here <https://us02web.zoom.us/meeting/register/Qk3qoVMiQESfy3PxmG2beQ> If you are unable to attend this session or would like to submit questions in advance, please contactCESP@gbif.org <mailto:cesp@gbif.org>.",
+    "url": "https://www.gbif.org/event/5o7afcgI0G5RfSacP3kmIF",
+    "start_time": "2026-12-08 08:00",
+    "end_time": "2026-12-08 10:00"
   }
 ]
