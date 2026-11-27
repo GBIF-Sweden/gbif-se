@@ -1770,9 +1770,17 @@
   {
     "uid": "5o7afcgI0G5RfSacP3kmIF",
     "title": "CESP 2027 call for proposals: Q&A session",
-    "description": "The GBIF Secretariat is hosting an open Q&A session (in English) for nodes and project partners interested in submitting proposals to the 2027 CESP programme. This forum is an opportunity to clarify any questions about the call’s criteria, format, applying for CESP grant and the programme more generally. If you are looking for partners, it is also an opportunity to seek support. Note: CESP proposals must be submitted by either the head of delegation or the node manager representing a current GBIF Participant (either voting or associate). This webinar is intended for heads of delegation, node managers, node staff and/or potential project partners. Register here <https://us02web.zoom.us/meeting/register/Qk3qoVMiQESfy3PxmG2beQ> If you are unable to attend this session or would like to submit questions in advance, please contactCESP@gbif.org <mailto:cesp@gbif.org>.",
+    "description": "The GBIF Secretariat is hosting an open Q&A session (in English) for nodes and project partners interested in submitting proposals to the2027 CESP call <>. This forum is an opportunity to clarify any questions about the call’s criteria, format, applying for CESP grant and the programme more generally. If you are looking for partners, it is also an opportunity to seek support. Note: CESP proposals must be submitted by either the head of delegation or the node manager representing a current GBIF Participant (either voting or associate). This webinar is intended for heads of delegation, node managers, node staff and/or potential project partners. Register here <https://us02web.zoom.us/meeting/register/Qk3qoVMiQESfy3PxmG2beQ> If you are unable to attend this session or would like to submit questions in advance, please contactCESP@gbif.org <mailto:cesp@gbif.org>.",
     "url": "https://www.gbif.org/event/5o7afcgI0G5RfSacP3kmIF",
     "start_time": "2026-12-08 08:00",
     "end_time": "2026-12-08 10:00"
+  },
+  {
+    "uid": "3VpHw2fvIBrEMm55Taupd9",
+    "title": "Hosted Portals Community Call | December",
+    "description": "A community call with network members who are currently running GBIF's hosted portal service <https://www.gbif.org/hosted-portals>. The meeting provides updates on progress aligning GBIF.org and Hosted Portals, as well as addressing community feedback. Anyone not currently involved in a hosted portal who wants to learn more can emailhostedportals@gbif.org <mailto:hostedportals@gbif.org> to request a Zoom link to join this call.",
+    "url": "https://www.gbif.org/event/3VpHw2fvIBrEMm55Taupd9",
+    "start_time": "2026-12-09 15:00",
+    "end_time": "2026-12-09 16:00"
   }
 ]
