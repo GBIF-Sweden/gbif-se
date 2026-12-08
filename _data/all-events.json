@@ -1750,5 +1750,29 @@
     "url": "https://www.gbif.org/event/3VpHw2fvIBrEMm55Taupd9",
     "start_time": "2026-12-09 15:00",
     "end_time": "2026-12-09 16:00"
+  },
+  {
+    "uid": "4fa4fb-213a-407d-a817-98f7291",
+    "title": "NIOO-KNAW and NLBIF Workshop: Sampling event data",
+    "description": "This workshop, organised by the Netherlands Institute of Ecology (NIOO-KNAW) and the Netherlands Biodiversity Information Facility (NLBIF), helps participants make their survey and monitoring data broadly accessible. The workshop teaches participatns how to make data interoperable (easily integrated into different databases and processed by software). The Darwin Core Biodiversity Data Standard (DwC) is used internationally for this purpose. The workshop deep dives into how to apply this standard to your data using the Humboldt Extension for Ecological Inventories. Expected sklills acquired through this workshop include: * Understanding how to standardize ecological survey and monitoring data * How to integrate the Humboldt Extension for Ecological Inventories in your dataset * How to publish your data to GBIF. If you are already a data publisher on GBIF, your data could be available on GBIF.org at the end of the workshop. Learn more <https://www.nlbif.nl/zelf-meedoen/>",
+    "url": "https://www.gbif.org/event/4fa4fb-213a-407d-a817-98f7291",
+    "start_time": "2026-12-09 01:00",
+    "end_time": "2026-12-09 01:00"
+  },
+  {
+    "uid": "8aafb0-c6b1-4dc2-a4b5-4b1100e",
+    "title": "Workshop on GBIF biodiversity data publishing at NTNU",
+    "description": "Participants will learn how to prepare, publish and openly share data, with practical guidance and support along the way. This workshop is hosted by the Norwegian University of Science and Technology (NTNU) Gjærevoll Centre in collaboration with GBIF Norway, the NTNU University Museum and the Arctic University Museum of Norway. Learn more <https://nettskjema.no/a/680023>",
+    "url": "https://www.gbif.org/event/8aafb0-c6b1-4dc2-a4b5-4b1100e",
+    "start_time": "2026-12-10 01:00",
+    "end_time": "2026-12-10 01:00"
+  },
+  {
+    "uid": "645339-cb87-4d30-b6c0-ac3fc40",
+    "title": "Mechanisms of adaptive radiation - Linking genomes to traits and ecology",
+    "description": "Join us in Stockholm for an international conference exploring the mechanisms that drive adaptive radiation. This conference brings together researchers working across evolutionary biology, genomics and ecology to explore how biological diversity emerges and evolves. Over three days, researchers from across Europe and beyond will meet to exchange perspectives on the links between genomic variation, phenotypic traits and ecological diversification. Learn more <https://www.nrm.se/MAR>",
+    "url": "https://www.gbif.org/event/645339-cb87-4d30-b6c0-ac3fc40",
+    "start_time": "2027-08-24 02:00",
+    "end_time": "2027-08-26 02:00"
   }
 ]
