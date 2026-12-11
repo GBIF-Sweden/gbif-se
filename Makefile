@@ -32,7 +32,7 @@ merge-events:
 	node ./_script/merge-events.js
 
 _clean-deps:
-	rm Gemfile.lock package-lock.json
+	rm -f Gemfile.lock package-lock.json
 
 bump-deps: _clean-deps rebuild
 	docker cp gbif-se-web-1:/node/package-lock.json .
