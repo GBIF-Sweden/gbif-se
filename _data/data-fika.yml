@@ -28,6 +28,8 @@
     How GBIF represents occurrences, events and measurements — and why sample/event data differs 
     from presence-only. Long vs wide format, SQL for cubes. Data management basics: folder 
     structures, file naming, version control, ReadMe files.
+  material: DataFika_04_GBIF_Data_Model.pdf
+  recording: dataFika_4_recording.mp4
 
 - date: 15 Jan 2027
   title: Data Cleaning
