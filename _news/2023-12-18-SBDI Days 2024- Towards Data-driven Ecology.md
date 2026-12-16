@@ -11,6 +11,4 @@ With this two-day event we invite the Swedish biodiversity research community to
 
 **Symposium topics include big data research in macroecology, challenges for biodiversity data research and data driven ecology, machine-learning and artificial intelligence applications in conservation, perspectives on digital twins for ecosystems, and scaling up DNA-based ecology research.**
 
-Read more at [biodiversitydata.se](https://biodiversitydata.se)
-
-[See PDF with Full Program](https://biodiversitydata.se/wp-content/uploads/2023/10/Program-SBDI-Days.pdf)
+Read more at [sbdi.se](https://sbdi.se)

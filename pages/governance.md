@@ -15,7 +15,7 @@ Only representatives from Voting Participant Countries (those countries making a
 The Governing Board has established [Rules of Procedure](https://www.gbif.org/document/80667/rules-of-procedure-of-the-gbif-governing-board), further elaborating on the provisions of the [Memorandum of Understanding (MoU)](https://www.gbif.org/mou) regarding the structure of the board, meetings, requirements for participation and the establishment of subsidiary bodies.
 
 ## GBIF Sweden Governance
-GBIF Sweden, operating under the SBDI (Swedish Biodiversity Data Infrastructure), is [governed by an independent Steering Committee (SC)](https://biodiversitydata.se/about/organization/governance/) comprised of seven representatives. These individuals possess extensive expertise in research and research infrastructure, both within Sweden and internationally.
+GBIF Sweden, operating under the SBDI (Swedish Biodiversity Data Infrastructure), is [governed by an independent Steering Committee (SC)](https://sbdi.se/about/organization/#governance) comprised of seven representatives. These individuals possess extensive expertise in research and research infrastructure, both within Sweden and internationally.
 
 The SC of SBDI is further supported by a Scientific Committee (SciC). The SciC consists of highly esteemed representatives from the biodiversity informatics and user communities on a global scale.
 
