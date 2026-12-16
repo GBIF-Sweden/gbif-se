@@ -1,7 +1,7 @@
 ---
 title: "Data Fika #5: Data Cleaning"
-start_time: 2027-01-08 11:00
-end_time: 2027-01-08 11:45
+start_time: 2027-01-15 11:00
+end_time: 2027-01-15 11:45
 location: Online
 description: >-
   Session 5 of Data Fika, GBIF Sweden's monthly online series on biodiversity data. Coordinate validation with CoordinateCleaner, taxonomic name resolution (Dyntaxa vs the GBIF backbone), date parsing, duplicates and encoding issues.
