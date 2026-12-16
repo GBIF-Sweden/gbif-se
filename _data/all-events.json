@@ -1750,5 +1750,13 @@
     "url": "https://www.gbif.org/event/adbc4d-158a-4328-8218-4ae5366",
     "start_time": "2027-02-19 01:00",
     "end_time": "2027-02-21 01:00"
+  },
+  {
+    "uid": "d9e3f6-0a7f-4489-b2a6-d4c7723",
+    "title": "Nordic Love Data Week 2027",
+    "description": "Välkommen! Tervetuloa! Velkommen! Welcome! Nordic universities and research institutions are taking part in the internationalLove Data Week <https://www.nordiclovedataweek.org/> again with a Nordic edition: five days of free online talks, workshops and events about looking after research data, with talks focusing on both FAIR and CARE data principles. This year's theme is Love Data: Handle with Care. No registration needed, join each session through the link in the agenda. Learn more <https://www.nordiclovedataweek.org/>",
+    "url": "https://www.gbif.org/event/d9e3f6-0a7f-4489-b2a6-d4c7723",
+    "start_time": "2027-02-08 01:00",
+    "end_time": "2027-02-12 01:00"
   }
 ]
