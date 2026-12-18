@@ -1758,5 +1758,21 @@
     "url": "https://www.gbif.org/event/d9e3f6-0a7f-4489-b2a6-d4c7723",
     "start_time": "2027-02-08 01:00",
     "end_time": "2027-02-12 01:00"
+  },
+  {
+    "uid": "185a81-e0b1-44a1-9230-1bb073e",
+    "title": "DwC DACK Hackathon",
+    "description": "This hackathon aims to develop solutions to map selected use cases in natural history collections (Material) to DarwinCore Data Package. Solutions for the use cases will be developed jointly in the hackathon between Collection Management System (CMS) providers, CMS users, publishers/GBIF Nodes and DiSSCo. The hackathon is open for project partners and additional stakeholders (e.g. additional CMS developers). Places for additional stakeholders are limited and allocated on a first-registered, first-served basis. Learn more <https://forms.gle/aRxwTYQ87q4Rhr2R8>",
+    "url": "https://www.gbif.org/event/185a81-e0b1-44a1-9230-1bb073e",
+    "start_time": "2027-03-15 01:00",
+    "end_time": "2027-03-16 01:00"
+  },
+  {
+    "uid": "bebd77-4729-40ba-8cf2-dc28499",
+    "title": "Living Data 2027",
+    "description": "Living Data 2027 is a joint initiative of Biodiversity Information Standards <https://www.tdwg.org/> (TDWG), the Group on Earth Observations Biodiversity Observation Network <https://geobon.org/> (GEO BON), the Society for the Preservation of Natural History Collections <https://spnhc.org/> (SPNHC), the International Barcode of Life <https://ibol.org/wp/> (iBOL), and the Quebec Centre for Biodiversity Science <https://qcbs.ca/> (QCBS), together with international and local partners. Living Data 2027 brings together researchers, data scientists, collections professionals, ecologists, innovators, policymakers, conservation practitioners, Indigenous and local knowledge holders, and biodiversity networks from around the world. Because the future of biodiversity science is not only about generating more data. It is about making better connections between data, knowledge, people and action - and making sure those connections reflect the places and communities where biodiversity is studied, understood, experienced and protected. Learn more <https://livingdata2027.com/>",
+    "url": "https://www.gbif.org/event/bebd77-4729-40ba-8cf2-dc28499",
+    "start_time": "2027-06-09 02:00",
+    "end_time": "2027-06-12 02:00"
   }
 ]
